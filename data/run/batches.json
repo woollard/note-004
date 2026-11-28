@@ -1,0 +1,302 @@
+{
+  "halves": {
+    "1": {
+      "input_file": "data/batch/main_half1.jsonl",
+      "input_sha256": "8b5f6efb4dadd233efd12fc220d6dd2f4dcde2bc2f2264dc9171ecde2165b46d",
+      "file": {
+        "object": "file",
+        "id": "file-Qum2fVRxgpLs6z14CwzrXi",
+        "purpose": "batch",
+        "filename": "main_half1.jsonl",
+        "bytes": 53684,
+        "created_at": 1791556335,
+        "expires_at": 1794148335,
+        "status": "processed",
+        "status_details": null
+      },
+      "batch": {
+        "id": "batch_6ac8faf000788190800f1120e1d1dc17",
+        "object": "batch",
+        "endpoint": "/v1/responses",
+        "model": "gpt-6-astra",
+        "errors": null,
+        "input_file_id": "file-Qum2fVRxgpLs6z14CwzrXi",
+        "completion_window": "24h",
+        "status": "completed",
+        "output_file_id": "file-48vkYg2gkEYEiGS7DnFJGA",
+        "error_file_id": null,
+        "created_at": 1791556336,
+        "in_progress_at": 1791556397,
+        "expires_at": 1791642736,
+        "finalizing_at": 1791556652,
+        "completed_at": 1791556658,
+        "failed_at": null,
+        "expired_at": null,
+        "cancelling_at": null,
+        "cancelled_at": null,
+        "request_counts": {
+          "total": 96,
+          "completed": 96,
+          "failed": 0
+        },
+        "usage": {
+          "input_tokens": 12048,
+          "output_tokens": 53340,
+          "total_tokens": 65388,
+          "input_tokens_details": {
+            "cached_tokens": 0
+          },
+          "output_tokens_details": {
+            "reasoning_tokens": 36984
+          }
+        },
+        "metadata": {
+          "experiment": "astra-effort",
+          "half": "1",
+          "freeze": "freeze-v1"
+        }
+      },
+      "submitted_at": "2026-10-09T14:32:16.633191+00:00",
+      "output_sha256": "753e5362fc9127ca2496c4626392be093a12f78496682de05eb89fad0e2e7f6a",
+      "fetched_at": "2026-10-09T14:38:33.416414+00:00"
+    },
+    "2": {
+      "input_file": "data/batch/main_half2.jsonl",
+      "input_sha256": "74fa3fc8682e464a44523448ea077751b1e877412fd4405bf82707d760eaa5c9",
+      "file": {
+        "object": "file",
+        "id": "file-VBRo7N7cjdStgPYWmxgzGd",
+        "purpose": "batch",
+        "filename": "main_half2.jsonl",
+        "bytes": 53656,
+        "created_at": 1791567909,
+        "expires_at": 1794159909,
+        "status": "processed",
+        "status_details": null
+      },
+      "batch": {
+        "id": "batch_6ac9282658d08190900c7d89fda3184d",
+        "object": "batch",
+        "endpoint": "/v1/responses",
+        "model": "gpt-6-astra",
+        "errors": null,
+        "input_file_id": "file-VBRo7N7cjdStgPYWmxgzGd",
+        "completion_window": "24h",
+        "status": "completed",
+        "output_file_id": "file-LJbSUTxpN6VQCjoNWWnBD6",
+        "error_file_id": null,
+        "created_at": 1791567910,
+        "in_progress_at": 1791567971,
+        "expires_at": 1791654310,
+        "finalizing_at": 1791568300,
+        "completed_at": 1791568305,
+        "failed_at": null,
+        "expired_at": null,
+        "cancelling_at": null,
+        "cancelled_at": null,
+        "request_counts": {
+          "total": 96,
+          "completed": 96,
+          "failed": 0
+        },
+        "usage": {
+          "input_tokens": 12048,
+          "output_tokens": 52328,
+          "total_tokens": 64376,
+          "input_tokens_details": {
+            "cached_tokens": 0
+          },
+          "output_tokens_details": {
+            "reasoning_tokens": 35926
+          }
+        },
+        "metadata": {
+          "experiment": "astra-effort",
+          "half": "2",
+          "freeze": "freeze-v1"
+        }
+      },
+      "submitted_at": "2026-10-09T17:45:10.817354+00:00",
+      "output_sha256": "435177ba33dba65f713a400c18a7dc9ca6ad9759d0ed8830f965f0b5c14512f0",
+      "fetched_at": "2026-10-09T17:53:30.725249+00:00"
+    }
+  },
+  "events": [
+    {
+      "kind": "file_upload",
+      "half": 1,
+      "http_status": 200,
+      "response": {
+        "object": "file",
+        "id": "file-Qum2fVRxgpLs6z14CwzrXi",
+        "purpose": "batch",
+        "filename": "main_half1.jsonl",
+        "bytes": 53684,
+        "created_at": 1791556335,
+        "expires_at": 1794148335,
+        "status": "processed",
+        "status_details": null
+      },
+      "input_sha256": "8b5f6efb4dadd233efd12fc220d6dd2f4dcde2bc2f2264dc9171ecde2165b46d",
+      "t": "2026-10-09T14:32:15.287341+00:00"
+    },
+    {
+      "kind": "batch_create",
+      "half": 1,
+      "http_status": 200,
+      "request": {
+        "input_file_id": "file-Qum2fVRxgpLs6z14CwzrXi",
+        "endpoint": "/v1/responses",
+        "completion_window": "24h",
+        "metadata": {
+          "experiment": "astra-effort",
+          "half": "1",
+          "freeze": "freeze-v1"
+        }
+      },
+      "response": {
+        "id": "batch_6ac8faf000788190800f1120e1d1dc17",
+        "object": "batch",
+        "endpoint": "/v1/responses",
+        "model": null,
+        "errors": null,
+        "input_file_id": "file-Qum2fVRxgpLs6z14CwzrXi",
+        "completion_window": "24h",
+        "status": "validating",
+        "output_file_id": null,
+        "error_file_id": null,
+        "created_at": 1791556336,
+        "in_progress_at": null,
+        "expires_at": 1791642736,
+        "finalizing_at": null,
+        "completed_at": null,
+        "failed_at": null,
+        "expired_at": null,
+        "cancelling_at": null,
+        "cancelled_at": null,
+        "request_counts": {
+          "total": 0,
+          "completed": 0,
+          "failed": 0
+        },
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "total_tokens": 0,
+          "input_tokens_details": {
+            "cached_tokens": 0
+          },
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "metadata": {
+          "experiment": "astra-effort",
+          "half": "1",
+          "freeze": "freeze-v1"
+        }
+      },
+      "t": "2026-10-09T14:32:16.632764+00:00"
+    },
+    {
+      "kind": "fetch",
+      "half": 1,
+      "status": "completed",
+      "counts": {
+        "total": 96,
+        "completed": 96,
+        "failed": 0
+      },
+      "actual_cost_batch_usd": 1.39374,
+      "t": "2026-10-09T14:38:33.418958+00:00"
+    },
+    {
+      "kind": "file_upload",
+      "half": 2,
+      "http_status": 200,
+      "response": {
+        "object": "file",
+        "id": "file-VBRo7N7cjdStgPYWmxgzGd",
+        "purpose": "batch",
+        "filename": "main_half2.jsonl",
+        "bytes": 53656,
+        "created_at": 1791567909,
+        "expires_at": 1794159909,
+        "status": "processed",
+        "status_details": null
+      },
+      "input_sha256": "74fa3fc8682e464a44523448ea077751b1e877412fd4405bf82707d760eaa5c9",
+      "t": "2026-10-09T17:45:09.684922+00:00"
+    },
+    {
+      "kind": "batch_create",
+      "half": 2,
+      "http_status": 200,
+      "request": {
+        "input_file_id": "file-VBRo7N7cjdStgPYWmxgzGd",
+        "endpoint": "/v1/responses",
+        "completion_window": "24h",
+        "metadata": {
+          "experiment": "astra-effort",
+          "half": "2",
+          "freeze": "freeze-v1"
+        }
+      },
+      "response": {
+        "id": "batch_6ac9282658d08190900c7d89fda3184d",
+        "object": "batch",
+        "endpoint": "/v1/responses",
+        "model": null,
+        "errors": null,
+        "input_file_id": "file-VBRo7N7cjdStgPYWmxgzGd",
+        "completion_window": "24h",
+        "status": "validating",
+        "output_file_id": null,
+        "error_file_id": null,
+        "created_at": 1791567910,
+        "in_progress_at": null,
+        "expires_at": 1791654310,
+        "finalizing_at": null,
+        "completed_at": null,
+        "failed_at": null,
+        "expired_at": null,
+        "cancelling_at": null,
+        "cancelled_at": null,
+        "request_counts": {
+          "total": 0,
+          "completed": 0,
+          "failed": 0
+        },
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "total_tokens": 0,
+          "input_tokens_details": {
+            "cached_tokens": 0
+          },
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "metadata": {
+          "experiment": "astra-effort",
+          "half": "2",
+          "freeze": "freeze-v1"
+        }
+      },
+      "t": "2026-10-09T17:45:10.816515+00:00"
+    },
+    {
+      "kind": "fetch",
+      "half": 2,
+      "status": "completed",
+      "counts": {
+        "total": 96,
+        "completed": 96,
+        "failed": 0
+      },
+      "actual_cost_batch_usd": 1.36844,
+      "t": "2026-10-09T17:53:30.727632+00:00"
+    }
+  ]
+}

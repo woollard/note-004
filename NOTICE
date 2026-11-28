@@ -1,0 +1,12 @@
+Experiment Note 04 research artifact
+Copyright 2026 David M. Woollard
+
+The source code in this repository is licensed under the Apache License,
+Version 2.0 (see LICENSE).
+
+The files data/run/half1_output.jsonl and data/run/half2_output.jsonl contain
+responses returned by a third-party hosted model (gpt-6-astra, accessed
+through the OpenAI Batch API), including opaque encrypted reasoning items.
+data/run/observations.csv, summary.json and REPORT.md are derived from them.
+The Apache License does not purport to grant rights in third-party model
+outputs beyond those the author holds; see README.md, "License".

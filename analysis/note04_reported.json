@@ -1,0 +1,18 @@
+{
+  "_source": "Values as printed in Experiment Note 04 (Woollard, October 2026): abstract, Sections 2-4 and Reproducibility. Used only to compare against values recomputed from data/; never used to compute anything. Strings keep the note's printed precision.",
+  "calls_total": "192",
+  "calls_per_condition": "48",
+  "items": "24",
+  "api_errors": "0",
+  "truncations": "0",
+  "mean_reasoning_tokens": {"SIMPLE": "256", "LEN": "230", "IRREL": "234", "REL": "800"},
+  "correct": {"SIMPLE": "48", "LEN": "47", "IRREL": "48", "REL": "48"},
+  "accuracy_pct": {"SIMPLE": "100", "LEN": "97.9", "IRREL": "100", "REL": "100"},
+  "REL_minus_SIMPLE": {"est": "544", "ci": ["502", "590"]},
+  "REL_minus_IRREL": "566",
+  "IRREL_minus_LEN": {"est": "4.0", "ci": ["-7.9", "15.4"], "ci_rounded": ["-8", "15"]},
+  "S": {"est": "-0.040", "ci": ["-0.068", "-0.014"]},
+  "per_item_REL_over_SIMPLE": {"min": "2.25", "max": "4.18", "median": "3.14", "items_REL_greater": "24"},
+  "sensitivity_S": {"geometric": "-0.038", "correct_only": "-0.040", "replicate_1": "-0.042", "replicate_2": "-0.039"},
+  "LEN_missing_answer_line": "1"
+}

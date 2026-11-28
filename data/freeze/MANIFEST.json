@@ -1,0 +1,65 @@
+{
+  "frozen_at": "2026-10-09T14:28:04.701655+00:00",
+  "tag": "freeze-v1",
+  "code_commit": "a507601f83cd4186d0599a584e7c6cb42f6ef15f",
+  "pilot_tag": "pilot-v1",
+  "pilot_commit": "3967f261419fd2234ffa483e2afebe5810a1e0bf",
+  "design": "DESIGN-v2.md with post-pilot amendments A1-A5",
+  "model": "gpt-6-astra",
+  "effort": "medium",
+  "mode": "standard",
+  "max_output_tokens": 32000,
+  "n_items": 24,
+  "replicates": 2,
+  "conditions": [
+    "SIMPLE",
+    "LEN",
+    "IRREL",
+    "REL"
+  ],
+  "n_requests": 192,
+  "seeds": {
+    "main_item_seed": 5201,
+    "main_order_seed": 5202,
+    "bootstrap_seed": 5103
+  },
+  "validation": {
+    "n_pass": 24,
+    "n_items": 24,
+    "all_pass": true
+  },
+  "projected_cost_batch_usd": {
+    "central": 2.8163,
+    "low": 2.5097,
+    "high": 3.1817,
+    "worst_case_all_at_cap": 153.7205
+  },
+  "cap_usd_batch": 25.0,
+  "sha256": {
+    "DESIGN-v2.md": "0cf792c527ca2abb2ecf2bb4748f4e34e99f94d90bfb885c2111488d2cdd2a73",
+    "config.json": "a94c3d644a758033f81724962f0a9a856a713da606110983a2858e54074fa015",
+    "requirements.txt": "284fea867700e02a5000251cf256f1dca9f4e4069196092ccf13f97af2bd4a30",
+    "README.md": "4dca47f7e77e3c0ffeafe5bd18ce09d02aa418c1d6b3fc42fb5c352930b021ae",
+    "data/pilot_items.jsonl": "eda3c150e76f3d433541f146399f68e16cfdb64507401da369f60718180820f7",
+    "data/main_items.jsonl": "911d3a0af10ff08e61bd82f188a9c845f27067316d1737492e0aa4568c2cbbe0",
+    "data/main_items.validation.json": "9119f0c9f381bb356b6259efaa60c11b9f05bdd7133655d9d14bd802ba45f33c",
+    "data/batch/main_half1.jsonl": "8b5f6efb4dadd233efd12fc220d6dd2f4dcde2bc2f2264dc9171ecde2165b46d",
+    "data/batch/main_half2.jsonl": "74fa3fc8682e464a44523448ea077751b1e877412fd4405bf82707d760eaa5c9",
+    "data/batch/projection.json": "56e2ef717ace247c93b16d59041c1c16e97ae28b6fd60f4cba7a2897333abd7d",
+    "tests/test_core.py": "3e308b5590d00b88cb57dca6bc888777daaef88ead4c586f4e76f90d3946c430",
+    "tests/test_main.py": "041ff2d209b8fd84ea4518885cd9b6edbc1279aa7eaecb67363d2b13e3bdf095",
+    "ae/__init__.py": "309651bade1b95ae568d9c7d19d18c152c29b849320e40b5a6c0308018b102d9",
+    "ae/analyze_main.py": "fc346c490a029a23feb5bf45b0981f59ce12c34de19ab7b7e7fe88c9084475ad",
+    "ae/analyze_pilot.py": "a0a5a300ff1539bf24f99a4b9684ff46baedbf38df5d020209bbe327432d47dd",
+    "ae/batch.py": "afffe2586ff3e80cbfc24b0ebe518330257de802bc9398da110290ddf083f357",
+    "ae/freeze.py": "846febade7198349b525c007e45a5be772f6569ba58419f4e3fa6ed92c757482",
+    "ae/generate.py": "572b7aa982dc7a15fea262869ff130d1e6224393bd23ec3cfcb50419b6c05f97",
+    "ae/len_passages.py": "4dc19169c66948a5e78a8281b1f24a92167efb8c6606a7720e8e208802bfd6ea",
+    "ae/pilot.py": "d254033d3b260cbf40eb9c223dd1f135321a6874ab8d610d6b077d6311a44512",
+    "ae/score.py": "6b615835c6b41a35c7faf5c7734c6cc4af04e20ff823fec3140bcb1d22325578",
+    "ae/solvers.py": "1262f5839ba089ad306e34f10f3bcdcb0f7691813b1c295e042dcccb71d2fc60",
+    "ae/stimuli.py": "33f13bde7a5e4ee317c46e0a7efffb8ebb262929f3417c8fb5c52239dc36825b",
+    "ae/validate.py": "f00b19265a1a15dc88a23bbb84cd2577ada484a02d1ad0a1466d08884901a143",
+    "ae/verify.py": "e86cc6dd3608d14aae6549fb315e97e01325166a8370459e5789e832e1aae470"
+  }
+}

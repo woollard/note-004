@@ -1,0 +1,80 @@
+{
+  "experiment": "astra-effort DESIGN-v2 (Looks Hard, Isn't)",
+  "endpoint": "https://api.openai.com/v1/responses",
+  "model": "gpt-6-astra",
+  "effort": "medium",
+  "mode": "standard",
+  "max_output_tokens": 32000,
+  "store": false,
+  "p": 997,
+  "k": 8,
+  "conditions": [
+    "SIMPLE",
+    "LEN",
+    "IRREL",
+    "REL"
+  ],
+  "pilot_items": "data/pilot_items.jsonl",
+  "pilot_item_seed": 5101,
+  "pilot_pool_size": 50,
+  "pilot_n_items": 3,
+  "pilot_replicates": 3,
+  "pilot_order_seed": 5102,
+  "pilot_out_dir": "runs/pilot",
+  "pilot_budget_cap_usd": 10.0,
+  "main_items": "data/main_items.jsonl",
+  "main_item_seed": 5201,
+  "main_budget_cap_usd_batch": 25.0,
+  "main_design_options": [
+    [
+      16,
+      3
+    ],
+    [
+      20,
+      2
+    ],
+    [
+      24,
+      2
+    ],
+    [
+      30,
+      1
+    ]
+  ],
+  "main_ci_halfwidth_target": 0.15,
+  "main_ci_halfwidth_abandon": 0.25,
+  "main_n_items": 24,
+  "main_replicates": 2,
+  "main_halves": [
+    [
+      1,
+      12
+    ],
+    [
+      13,
+      24
+    ]
+  ],
+  "main_order_seed": 5202,
+  "batch_dir": "data/batch",
+  "main_out_dir": "runs/main",
+  "batch_endpoint": "/v1/responses",
+  "completion_window": "24h",
+  "api_base": "https://api.openai.com/v1",
+  "bootstrap_seed": 5103,
+  "bootstrap_draws": 10000,
+  "sim_seed": 5104,
+  "sim_draws": 4000,
+  "len_match_tolerance": 0.1,
+  "tokenizer_proxy": "o200k_base",
+  "concurrency": 4,
+  "max_retries": 2,
+  "timeout_s": 1800,
+  "price_input_per_token": 1e-05,
+  "price_cached_input_per_token": 1e-06,
+  "price_output_per_token": 5e-05,
+  "batch_discount": 0.5,
+  "price_note": "OpenAI list price for gpt-6-astra, checked 2026-10-08: $10 input / $1 cached input / $50 output per M tokens; Batch and Flex 50%. Prompts over 272K tokens are priced higher, which never applies here."
+}

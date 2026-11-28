@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or data, please cite the technical note it
+  accompanies (preferred citation below) and this repository.
+type: software
+title: >-
+  Experiment Note 04 research artifact: Looks Hard, Isn’t: Reasoning-Token
+  Allocation Under Relevant and Irrelevant Complexity in GPT-6 Astra
+abstract: >-
+  Matched modular-arithmetic problem generator, independent reference
+  solvers, the frozen freeze-v1 stimuli (24 items, four conditions), the
+  original OpenAI Batch API harness and request files, the recorded
+  responses for all 192 calls, and the scoring, two-stage bootstrap and
+  sensitivity analyses for Experiment Note 04, which measures API-reported
+  reasoning-token allocation in GPT-6 Astra at fixed medium reasoning effort
+  when added mathematical structure is irrelevant or relevant to the
+  requested answer.
+authors:
+  - family-names: Woollard
+    given-names: David M.
+repository-code: "https://github.com/woollard/note-004"
+license: Apache-2.0
+version: 1.0.0
+keywords:
+  - experimental-notes
+  - reasoning tokens
+  - inference-time compute
+  - model evaluation
+preferred-citation:
+  type: report
+  title: "Looks Hard, Isn’t: Reasoning-Token Allocation Under Relevant and Irrelevant Complexity in GPT-6 Astra"
+  authors:
+    - family-names: Woollard
+      given-names: David M.
+      affiliation: Standard AI
+  collection-title: Experiment Notes
+  number: "04"
+  year: 2026
+  month: 10
+  url: "https://labs.standard.ai/notes/Note-04.pdf"

@@ -1,0 +1,54 @@
+{
+  "basis": "pilot P1 usage (runs/pilot/raw.jsonl, tag pilot-v1), Batch = 50% of list price, no caching assumed",
+  "pilot_input_token_offset_vs_proxy": 6.0,
+  "pilot_output_tokens_by_condition": {
+    "SIMPLE": {
+      "n": 9,
+      "mean": 414.77777777777777,
+      "min": 358,
+      "max": 501
+    },
+    "LEN": {
+      "n": 9,
+      "mean": 386.77777777777777,
+      "min": 352,
+      "max": 444
+    },
+    "IRREL": {
+      "n": 9,
+      "mean": 406.8888888888889,
+      "min": 363,
+      "max": 443
+    },
+    "REL": {
+      "n": 9,
+      "mean": 1038.111111111111,
+      "min": 918,
+      "max": 1163
+    }
+  },
+  "halves": {
+    "half1": {
+      "requests": 96,
+      "central": 1.4082,
+      "low": 1.2548,
+      "high": 1.5908,
+      "worst_case_all_at_cap": 76.8602
+    },
+    "half2": {
+      "requests": 96,
+      "central": 1.4082,
+      "low": 1.2548,
+      "high": 1.5908,
+      "worst_case_all_at_cap": 76.8602
+    }
+  },
+  "total_usd": {
+    "central": 2.8163,
+    "low": 2.5097,
+    "high": 3.1817,
+    "worst_case_all_at_cap": 153.7205
+  },
+  "cap_usd_batch": 25.0,
+  "half2_gate": "submit half 2 only if 2 x actual half-1 cost <= cap"
+}

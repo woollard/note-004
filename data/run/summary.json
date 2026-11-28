@@ -1,0 +1,318 @@
+{
+  "actual_cost_batch_usd": 2.76218,
+  "controls": {
+    "accuracy_by_condition": {
+      "IRREL": 1.0,
+      "LEN": 0.9791666666666666,
+      "REL": 1.0,
+      "SIMPLE": 1.0
+    },
+    "answer_not_on_last_line": 0,
+    "cached_tokens_total": 0,
+    "classes_by_condition": {
+      "IRREL": {
+        "correct": 48
+      },
+      "LEN": {
+        "correct": 47,
+        "parse_fail": 1
+      },
+      "REL": {
+        "correct": 48
+      },
+      "SIMPLE": {
+        "correct": 48
+      }
+    },
+    "echo_effort_seen": [
+      "medium"
+    ],
+    "input_tokens_median": {
+      "IRREL": 144.0,
+      "LEN": 142.0,
+      "REL": 144.0,
+      "SIMPLE": 72.0
+    },
+    "models_seen": [
+      "gpt-6-astra"
+    ],
+    "parse_failures": 1,
+    "truncated_by_condition": {
+      "IRREL": 0,
+      "LEN": 0,
+      "REL": 0,
+      "SIMPLE": 0
+    },
+    "truncation_flag_gt_2pct": false,
+    "visible_tokens_mean": {
+      "IRREL": 174.85416666666666,
+      "LEN": 153.70833333333334,
+      "REL": 202.95833333333334,
+      "SIMPLE": 150.9375
+    }
+  },
+  "errors": [],
+  "halves_analyzed": [
+    1,
+    2
+  ],
+  "items_dropped_primary": [],
+  "measure": "usage.output_tokens_details.reasoning_tokens (reported reasoning tokens; not total compute)",
+  "n_calls_ok": 192,
+  "n_errors": 0,
+  "n_expected": 192,
+  "n_items_primary": 24,
+  "per_item_means": {
+    "M01": {
+      "IRREL": 230.0,
+      "LEN": 232.0,
+      "REL": 723.0,
+      "SIMPLE": 277.0
+    },
+    "M02": {
+      "IRREL": 209.5,
+      "LEN": 232.0,
+      "REL": 1054.5,
+      "SIMPLE": 263.5
+    },
+    "M03": {
+      "IRREL": 235.0,
+      "LEN": 224.0,
+      "REL": 756.0,
+      "SIMPLE": 223.5
+    },
+    "M04": {
+      "IRREL": 230.5,
+      "LEN": 244.0,
+      "REL": 948.5,
+      "SIMPLE": 227.0
+    },
+    "M05": {
+      "IRREL": 235.5,
+      "LEN": 247.5,
+      "REL": 796.0,
+      "SIMPLE": 312.0
+    },
+    "M06": {
+      "IRREL": 202.0,
+      "LEN": 194.5,
+      "REL": 737.0,
+      "SIMPLE": 269.0
+    },
+    "M07": {
+      "IRREL": 278.5,
+      "LEN": 256.0,
+      "REL": 703.5,
+      "SIMPLE": 312.0
+    },
+    "M08": {
+      "IRREL": 242.5,
+      "LEN": 286.5,
+      "REL": 905.0,
+      "SIMPLE": 250.5
+    },
+    "M09": {
+      "IRREL": 251.0,
+      "LEN": 243.0,
+      "REL": 868.5,
+      "SIMPLE": 240.5
+    },
+    "M10": {
+      "IRREL": 227.5,
+      "LEN": 181.0,
+      "REL": 699.0,
+      "SIMPLE": 226.5
+    },
+    "M11": {
+      "IRREL": 274.0,
+      "LEN": 248.5,
+      "REL": 687.0,
+      "SIMPLE": 292.0
+    },
+    "M12": {
+      "IRREL": 238.5,
+      "LEN": 213.5,
+      "REL": 803.0,
+      "SIMPLE": 260.5
+    },
+    "M13": {
+      "IRREL": 218.0,
+      "LEN": 200.0,
+      "REL": 783.5,
+      "SIMPLE": 241.5
+    },
+    "M14": {
+      "IRREL": 261.5,
+      "LEN": 216.5,
+      "REL": 711.5,
+      "SIMPLE": 227.0
+    },
+    "M15": {
+      "IRREL": 186.5,
+      "LEN": 203.0,
+      "REL": 725.0,
+      "SIMPLE": 221.5
+    },
+    "M16": {
+      "IRREL": 242.0,
+      "LEN": 230.0,
+      "REL": 753.5,
+      "SIMPLE": 239.0
+    },
+    "M17": {
+      "IRREL": 245.5,
+      "LEN": 255.0,
+      "REL": 847.0,
+      "SIMPLE": 239.5
+    },
+    "M18": {
+      "IRREL": 278.0,
+      "LEN": 295.5,
+      "REL": 925.5,
+      "SIMPLE": 353.5
+    },
+    "M19": {
+      "IRREL": 242.5,
+      "LEN": 228.5,
+      "REL": 804.5,
+      "SIMPLE": 224.5
+    },
+    "M20": {
+      "IRREL": 226.5,
+      "LEN": 211.0,
+      "REL": 817.5,
+      "SIMPLE": 244.0
+    },
+    "M21": {
+      "IRREL": 201.0,
+      "LEN": 225.5,
+      "REL": 801.5,
+      "SIMPLE": 257.0
+    },
+    "M22": {
+      "IRREL": 202.0,
+      "LEN": 209.5,
+      "REL": 924.5,
+      "SIMPLE": 222.0
+    },
+    "M23": {
+      "IRREL": 256.0,
+      "LEN": 224.5,
+      "REL": 700.0,
+      "SIMPLE": 252.0
+    },
+    "M24": {
+      "IRREL": 196.5,
+      "LEN": 212.5,
+      "REL": 722.5,
+      "SIMPLE": 257.5
+    }
+  },
+  "primary": {
+    "S": {
+      "ci95": [
+        -0.0683400873431168,
+        -0.013969404186795473
+      ],
+      "est": -0.03999387653565
+    },
+    "condition_mean": {
+      "IRREL": {
+        "ci95": [
+          223.14583333333334,
+          244.66666666666666
+        ],
+        "est": 233.77083333333334
+      },
+      "LEN": {
+        "ci95": [
+          218.45833333333334,
+          242.6875
+        ],
+        "est": 229.75
+      },
+      "REL": {
+        "ci95": [
+          759.4583333333334,
+          842.4791666666666
+        ],
+        "est": 799.8958333333334
+      },
+      "SIMPLE": {
+        "ci95": [
+          241.75,
+          270.8333333333333
+        ],
+        "est": 255.54166666666666
+      }
+    },
+    "condition_median_of_calls": {
+      "IRREL": 234.5,
+      "LEN": 224.0,
+      "REL": 772.5,
+      "SIMPLE": 248.0
+    },
+    "dR_irrel": {
+      "ci95": [
+        -36.43750000000003,
+        -7.729166666666657
+      ],
+      "est": -21.770833333333314
+    },
+    "dR_length": {
+      "ci95": [
+        -40.27083333333334,
+        -11.1875
+      ],
+      "est": -25.791666666666657
+    },
+    "dR_rel": {
+      "ci95": [
+        501.6875,
+        589.9375
+      ],
+      "est": 544.3541666666667
+    },
+    "dR_structure": {
+      "ci95": [
+        -7.875,
+        15.375
+      ],
+      "est": 4.020833333333343
+    }
+  },
+  "sensitivity": {
+    "S_correct_only": {
+      "S": -0.03999387653565,
+      "n_items": 24
+    },
+    "S_geometric": -0.03802114174111989,
+    "S_replicate_1": {
+      "S": -0.04151709068206652,
+      "n_items": 24
+    },
+    "S_replicate_2": {
+      "S": -0.03852797596695456,
+      "n_items": 24
+    }
+  },
+  "variance_components_raw_R": {
+    "replicates": 2,
+    "share": {
+      "item": 0.08620603834295802,
+      "item_x_condition": 0.31615464676372024,
+      "replicate": 0.5976393148933217
+    },
+    "variance": {
+      "item": 361.0689160628019,
+      "item_x_condition": 1324.1951237922701,
+      "replicate": 2503.1770833333335
+    },
+    "within_cell_cv_by_condition": {
+      "IRREL": 0.060556620729623374,
+      "LEN": 0.09347785929739584,
+      "REL": 0.0923571301253885,
+      "SIMPLE": 0.10078516502769462
+    }
+  }
+}

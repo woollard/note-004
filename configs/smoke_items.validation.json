@@ -1,0 +1,42 @@
+{
+  "n_items": 1,
+  "n_pass": 1,
+  "unique_item_ids": true,
+  "unique_params": true,
+  "tokenizer_proxy": "o200k_base",
+  "items": [
+    {
+      "item_id": "M01",
+      "tokens_proxy": {
+        "SIMPLE": 66,
+        "LEN": 136,
+        "IRREL": 138,
+        "REL": 138
+      },
+      "failures": [],
+      "checks": {
+        "params_match_config": true,
+        "prompt_sha256": true,
+        "wrapper_identical": true,
+        "general_solver_matches_stored": true,
+        "single_solver_matches_stored": true,
+        "single_solver_rejects_REL": true,
+        "same_answer_SIMPLE_LEN_IRREL": true,
+        "REL_answer_differs": true,
+        "IRREL_REL_one_symbol": true,
+        "LEN_is_passage_plus_SIMPLE": true,
+        "LEN_passage_clean": true,
+        "no_short_cycles": true,
+        "answer_not_in_prompt": true,
+        "IRREL_ablation_unchanged": true,
+        "IRREL_perturb_yz_unchanged": true,
+        "REL_perturb_yz_changes": true,
+        "diagnostics_match": true,
+        "diagnostics_distinct": true,
+        "LEN_token_match": true,
+        "REL_IRREL_same_tokens": true
+      }
+    }
+  ],
+  "all_pass": true
+}
